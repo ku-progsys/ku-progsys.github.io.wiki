@@ -2,6 +2,10 @@
 
 We use [Zulip](https://kups.zulipchat.com/) for all lab communication. All announcements, advertisements, and conversations are done over threaded chat. Please send Sankha an email to join the lab Zulip.
 
+## GitHub
+
+We use the [ku-progsys](https://github.com/ku-progsys) GitHub to collaborate on code. All members have open-access to repositories.
+
 ## Group Meetings
 
 We have a one-on-one meeting weekly for every student. Further, we do 15 minute status meetings thrice a week for the entire group. The status meetings are stand-up meetings where everyone shares a quick update of what they have done and what they are planning to work on next. It is intended to keep the group updated about everyone's research and schedule emergency meetings with Sankha in-case someone is blocked.
