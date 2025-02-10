@@ -12,7 +12,7 @@ We have a one-on-one meeting weekly for every student. Further, we do 15 minute 
 
 Status meetings are typically in-person. There is an Zoom or write-in option.
 
-**Spring 2025 Status Meetings:** Tue, Thu, and Fri at 12:30pm
+**Spring 2025 Status Meetings:** Tue and Thu at 12:30pm in Eaton 2034. Fri after reading group in Nichols.
 
 ## Reading Group
 
@@ -20,4 +20,4 @@ The Lambda Reading Group meets weekly to discuss papers in the area of programmi
 
 All announcements are sent on lambda-reading@ku.edu mailing list. Please send Sankha (sankha@ku.edu) an email to join it.
 
-**Spring 2025 Meetings:** Fri at 10am
+**Spring 2025 Meetings:** Fri at 11am - 12pm
